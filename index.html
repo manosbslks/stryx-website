@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Astryx Client: free Minecraft client with 34 mods</title>
+    <meta name="description" content="Astryx Client brings 34 mods to Minecraft Java 1.21.11: minimap, zoom, waypoints, a HUD you arrange yourself, cosmetics and more. Free, with the Astryx Launcher for Windows." />
+    <meta name="theme-color" content="#17181B" />
+    <link rel="icon" type="image/png" href="/logo-64.png" />
+    <meta property="og:title" content="Astryx Client" />
+    <meta property="og:description" content="34 mods for Minecraft Java 1.21.11 in one free client." />
+    <meta property="og:image" content="/shots/title.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Tektur for headings, Tiny5 for the pixel text from the game. Body text is Segoe UI on Windows,
+         as in the launcher; Sofia Sans stands in elsewhere. All three have Greek. -->
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wdth,wght@75..100,400..800&family=Tiny5&family=Sofia+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/shots/title.jpg" fetchpriority="high" />
+  </head>
+  <body>
+    <!-- Netlify Forms finds this copy at deploy time. The visible form posts the same fields. -->
+    <form name="feedback" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="feedback" />
+      <input name="bot-field" />
+      <input name="kind" />
+      <input name="hearts" />
+      <textarea name="message"></textarea>
+      <input name="contact" />
+      <input name="lang" />
+    </form>
+    <div id="root" data-page="home"></div>
+    <noscript>Astryx needs JavaScript for this page. The download is at /download/.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

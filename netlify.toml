@@ -1,0 +1,9 @@
+# Netlify builds the site with Vite and publishes dist/.
+# Redirects and headers live in public/_redirects and public/_headers,
+# so they also work when dist/ is dragged onto Netlify Drop.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
