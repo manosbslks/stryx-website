@@ -32,6 +32,7 @@ then deploy once more. Feedback from the site then shows up under Forms, and Net
 ## Where things are
 
 - `src/config.js`: version, download link, file size and SHA-256. Change these for each release.
+- `src/data/versions.js`: every release and what it changed, in Greek and English, newest first. Add each new release on top: the Download page lists the changes of the version it offers, and `/versions/` shows them all.
 - `src/strings.js`: every sentence in Greek and English, the mod list and the hotbar tour.
 - `public/downloads/`: the setup (`Astryx-Setup-<version>.exe`) the Download button serves. For a new release,
   put the new setup here, delete the old one, and update `src/config.js`; the steps on the Download page
