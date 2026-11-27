@@ -3,6 +3,18 @@
 // kind: 'fix' (something that was broken works), 'new' (something you did not have), 'fast' (quicker).
 export const VERSIONS = [
   {
+    version: '2.8.0',
+    date: '2026-11-27',
+    title: { en: 'A calmer, smoother launcher and offline profiles', el: 'Πιο ήρεμος και πιο ομαλός launcher, και offline profiles' },
+    items: [
+      { kind: 'new', en: 'A new, quieter look: neutral greys and one green for Play and what is on. No more purple tints, glows or light sweeps.', el: 'Νέα, πιο ήσυχη εμφάνιση: ουδέτερα γκρι και ένα πράσινο για το Play και ό,τι είναι ανοιχτό. Τέλος τα μωβ, οι λάμψεις και τα φώτα που περνούν.' },
+      { kind: 'fast', en: 'The launcher no longer lags. Nothing moves while you do nothing, and pages draw two to three times faster.', el: 'Ο launcher δεν κολλάει πια. Τίποτα δεν κινείται όταν δεν κάνεις κάτι, και οι σελίδες ζωγραφίζονται δύο με τρεις φορές πιο γρήγορα.' },
+      { kind: 'fast', en: 'The launcher opens sooner: Java keeps its classes ready-made after the first time you close it.', el: 'Ο launcher ανοίγει πιο γρήγορα: η Java κρατάει έτοιμες τις classes της μετά το πρώτο κλείσιμο.' },
+      { kind: 'new', en: 'Offline profiles for players who own the game: with a Microsoft account that owns Minecraft signed in, play under another name in single player, on LAN and on offline-mode servers.', el: 'Offline profiles για όσους έχουν το παιχνίδι: με συνδεδεμένο λογαριασμό Microsoft που έχει το Minecraft, παίζεις με άλλο όνομα σε single player, LAN και servers σε offline mode.' },
+      { kind: 'fix', en: 'The Maximum FPS profile is back on the G1 collector: with ZGC, testers saw lower FPS.', el: 'Το προφίλ Maximum FPS γύρισε στον G1 collector: με τον ZGC οι testers έβλεπαν λιγότερα FPS.' }
+    ]
+  },
+  {
     version: '2.7.2',
     date: '2026-11-27',
     title: { en: 'Fixes: the setup installs again, and Greek user names work', el: 'Fixes: το setup εγκαθιστά ξανά, και τα ελληνικά ονόματα χρήστη δουλεύουν' },
