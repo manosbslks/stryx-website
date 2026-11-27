@@ -7,9 +7,9 @@ export const DOWNLOAD = {
   date: '2026-11-27',
   file: 'Astryx-Setup-2.7.1.exe',
   url: '/downloads/Astryx-Setup-2.7.1.exe',
-  // What Windows Explorer shows for 30,659,584 bytes.
-  size: '29.2 MB',
-  sha256: '9f4122ff3c6d703a9ffbef4eea2fcf98f07929faee01725ea2c2a743d51e0b42'
+  // What Windows Explorer shows for 30,564,352 bytes.
+  size: '29.1 MB',
+  sha256: 'c331b9977e1e78b82c569a6e7c707d4148200e9a6253b99fb94aeeb4b519e1fe'
 };
 
 export const DISCORD = 'https://discord.gg/qWD2Wcj6bz';

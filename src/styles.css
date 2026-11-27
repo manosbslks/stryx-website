@@ -1825,3 +1825,182 @@ a {
     animation: none;
   }
 }
+
+/* Versions: every release on a timeline, newest first. Each change carries its kind: green for
+   a fix, lapis for something new, amethyst for something faster. The newest release's dot pulses. */
+.vr {
+  padding-top: var(--header);
+}
+.vr__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: clamp(28px, 5vw, 72px);
+  padding-block: clamp(56px, 8vw, 104px) clamp(32px, 4vw, 48px);
+}
+.vr__title {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.94;
+  font-weight: 800;
+  font-stretch: 75%;
+}
+.vr__hero .lead {
+  max-width: 58ch;
+}
+.vr__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 clamp(32px, 4vw, 48px);
+}
+.vr__chip {
+  gap: 10px;
+}
+.vr__count {
+  padding: 3px 7px;
+  background: var(--tuff);
+  color: var(--muted);
+  font: 600 0.8125rem/1 var(--display);
+}
+.vr__chip.is-on .vr__count {
+  background: color-mix(in srgb, var(--lapis) 40%, transparent);
+  color: var(--bone);
+}
+.vr__timeline {
+  position: relative;
+  margin: 0;
+  padding: 0 0 24px 38px;
+  list-style: none;
+}
+.vr__timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 10px;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(var(--lapis), var(--line) 260px, var(--line));
+}
+.vr__release {
+  position: relative;
+  padding-bottom: clamp(44px, 5vw, 72px);
+}
+.vr__dot {
+  position: absolute;
+  left: -38px;
+  top: 12px;
+  width: 16px;
+  height: 16px;
+  background: var(--deepslate);
+  border: 2px solid var(--rim);
+}
+.vr__release.is-latest .vr__dot {
+  background: var(--lapis);
+  border-color: var(--lapis-hover);
+  animation: vr-pulse 2.4s ease-in-out infinite;
+}
+@keyframes vr-pulse {
+  0%, 100% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--lapis) 28%, transparent); }
+  50% { box-shadow: 0 0 0 11px color-mix(in srgb, var(--lapis) 6%, transparent); }
+}
+.vr__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 16px;
+}
+.vr__version {
+  margin: 0;
+  font: 800 clamp(2.25rem, 4vw, 3.25rem)/1 var(--display);
+  font-stretch: 78%;
+}
+.vr__latest {
+  padding: 6px 10px;
+  background: var(--lapis);
+  color: var(--on-lapis);
+  font: 600 0.8125rem/1 var(--display);
+}
+.vr__head time {
+  color: var(--faint);
+  font-size: 0.9375rem;
+}
+.vr__name {
+  max-width: 62ch;
+  margin: 10px 0 0;
+  color: var(--soft);
+  font-size: 1.0625rem;
+}
+.vr__items {
+  display: grid;
+  gap: 8px;
+  max-width: 900px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.vr__item {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 13px 16px;
+  background: var(--tuff);
+  border-left: 3px solid var(--rim);
+  color: var(--soft);
+  transition: background 0.15s, transform 0.2s;
+}
+.vr__item:hover {
+  background: var(--andesite);
+  transform: translateX(4px);
+}
+.vr__tag {
+  padding-top: 4px;
+  color: var(--muted);
+  font: 600 0.75rem/1 var(--display);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.vr__item--fix { border-left-color: #5fc98f; }
+.vr__item--fix .vr__tag { color: #86dcaa; }
+.vr__item--new { border-left-color: var(--lapis); }
+.vr__item--new .vr__tag { color: var(--lapis-hover); }
+.vr__item--fast { border-left-color: var(--amethyst); }
+.vr__item--fast .vr__tag { color: var(--amethyst); }
+.vr__dl,
+.dl__all {
+  display: inline-block;
+  margin-top: 18px;
+}
+.dl__news-name {
+  margin: 14px 0 0;
+  color: var(--soft);
+}
+.dl__news {
+  margin-top: 18px;
+}
+.site-nav a.is-current {
+  color: #fff;
+  box-shadow: inset 0 -2px 0 var(--lapis);
+}
+@media (max-width: 900px) {
+  .vr__hero {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
+@media (max-width: 640px) {
+  .vr__item {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .vr__timeline {
+    padding-left: 28px;
+  }
+  .vr__dot {
+    left: -28px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vr__release.is-latest .vr__dot { animation: none; }
+  .vr__item, .vr__item:hover { transition: none; transform: none; }
+}

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import SplitText from '../components/reactbits/SplitText';
 import PlayButton from '../components/PlayButton';
 import { DOWNLOAD } from '../config';
+import { VERSIONS } from '../data/versions';
 import { useLang } from '../i18n';
 import { gsap, useGSAP } from '../lib/gsap';
 import { useReducedMotion } from '../lib/useReducedMotion';
@@ -14,6 +15,8 @@ export default function DownloadPage() {
   const reduced = useReducedMotion();
   const root = useRef(null);
   const [copied, setCopied] = useState(false);
+  // What the version on offer changed; the versions page has every release.
+  const latest = VERSIONS.find(v => v.version === DOWNLOAD.version) ?? VERSIONS[0];
 
   useGSAP(
     () => {
@@ -101,9 +104,16 @@ export default function DownloadPage() {
         </div>
         <div>
           <h2>{t('download.newTitle', { version: DOWNLOAD.version })}</h2>
-          <ul className="square-list">
-            {t('download.news').map(item => <li key={item}>{item}</li>)}
+          <p className="dl__news-name">{latest.title[lang] ?? latest.title.en}</p>
+          <ul className="vr__items dl__news">
+            {latest.items.map(item => (
+              <li key={item.en} className={`vr__item vr__item--${item.kind}`}>
+                <span className="vr__tag">{t(`versions.kinds.${item.kind}`)}</span>
+                <span>{item[lang] ?? item.en}</span>
+              </li>
+            ))}
           </ul>
+          <a className="text-link dl__all" href="/versions/">{t('download.allVersions')}</a>
         </div>
       </section>
 

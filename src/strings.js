@@ -111,9 +111,18 @@ export const strings = {
   en: {
     meta: {
       home: 'Astryx Client: free Minecraft client with 34 mods',
-      download: 'Download Astryx for Windows'
+      download: 'Download Astryx for Windows',
+      versions: 'Astryx versions and what changed'
     },
-    nav: { features: 'Features', mods: 'Mods', free: 'Free', feedback: 'Feedback', download: 'Download', language: 'Language', home: 'Astryx home', menu: 'Menu' },
+    nav: { features: 'Features', mods: 'Mods', free: 'Free', feedback: 'Feedback', versions: 'Versions', download: 'Download', language: 'Language', home: 'Astryx home', menu: 'Menu' },
+    versions: {
+      title: 'Every version',
+      text: 'What changed in each of the {n} Astryx releases, newest first: what was fixed, what is new and what got faster.',
+      filter: 'Show',
+      kinds: { all: 'All', fix: 'Fixes', new: 'New', fast: 'Faster' },
+      latest: 'Latest',
+      download: 'Get {version} on the Download page'
+    },
     hero: {
       title: 'What you would add with mods, ready in one client.',
       text: 'Astryx Client brings 34 mods to Minecraft Java 1.21.11: a minimap, zoom, a HUD you arrange yourself, waypoints, cosmetics and more. One key opens all of it.',
@@ -230,15 +239,8 @@ export const strings = {
       ],
       needsTitle: 'You need',
       needs: ['Windows 10 or 11, 64-bit', 'A Minecraft: Java Edition account', 'Internet for the first download'],
-      newTitle: 'New in {version}',
-      news: [
-        'Settings you change in the game are kept, also after a restart',
-        'A new look for the whole launcher, with cards and animations on every page',
-        'A faster first launch: music downloads after the game starts',
-        'Minecraft menus, the title screen and the mods menu in the Astryx look, with a smooth font',
-        'Working FPS lows, scoreboard prefixes, health on players and mobs, and a smooth minimap with players',
-        'A cog on every widget in the HUD editor'
-      ],
+      newTitle: 'What {version} changed',
+      allVersions: 'Every version and what it changed',
       license: 'Free for personal use. You can give a copy to a friend, but do not reupload or sell it.',
       back: 'Back to the client'
     },
@@ -252,9 +254,18 @@ export const strings = {
   el: {
     meta: {
       home: 'Astryx Client: δωρεάν Minecraft client με 34 mods',
-      download: 'Κατέβασε το Astryx για Windows'
+      download: 'Κατέβασε το Astryx για Windows',
+      versions: 'Εκδόσεις του Astryx και τι άλλαξε'
     },
-    nav: { features: 'Features', mods: 'Mods', free: 'Δωρεάν', feedback: 'Feedback', download: 'Download', language: 'Γλώσσα', home: 'Αρχική του Astryx', menu: 'Μενού' },
+    nav: { features: 'Features', mods: 'Mods', free: 'Δωρεάν', feedback: 'Feedback', versions: 'Εκδόσεις', download: 'Download', language: 'Γλώσσα', home: 'Αρχική του Astryx', menu: 'Μενού' },
+    versions: {
+      title: 'Όλες οι εκδόσεις',
+      text: 'Τι άλλαξε σε κάθε μία από τις {n} εκδόσεις του Astryx, από την πιο νέα: τι διορθώθηκε, τι είναι καινούργιο και τι έγινε πιο γρήγορο.',
+      filter: 'Δείξε',
+      kinds: { all: 'Όλα', fix: 'Fixes', new: 'Νέα', fast: 'Πιο γρήγορα' },
+      latest: 'Τελευταία',
+      download: 'Κατέβασε την {version} από τη σελίδα Download'
+    },
     hero: {
       title: 'Ό,τι θα έβαζες με mods, έτοιμο σε ένα client.',
       text: 'Το Astryx Client φέρνει 34 mods στο Minecraft Java 1.21.11: minimap, zoom, HUD που το στήνεις όπως θέλεις, waypoints, cosmetics και άλλα. Ένα πλήκτρο τα ανοίγει όλα.',
@@ -370,15 +381,8 @@ export const strings = {
       ],
       needsTitle: 'Χρειάζεσαι',
       needs: ['Windows 10 ή 11, 64-bit', 'Λογαριασμό Minecraft: Java Edition', 'Internet για το πρώτο κατέβασμα'],
-      newTitle: 'Νέα στην {version}',
-      news: [
-        'Οι ρυθμίσεις που αλλάζεις μέσα στο παιχνίδι μένουν, και μετά από restart',
-        'Νέα εμφάνιση σε όλο τον launcher, με κάρτες και animations σε κάθε σελίδα',
-        'Πιο γρήγορη πρώτη εκκίνηση: η μουσική κατεβαίνει αφού ανοίξει το παιχνίδι',
-        'Τα μενού του Minecraft, η αρχική οθόνη και το μενού των mods με το στυλ του Astryx και καθαρή γραμματοσειρά',
-        'FPS lows που δουλεύουν, prefixes στο scoreboard, ζωή σε παίκτες και mobs, και ομαλό minimap με παίκτες',
-        'Γρανάζι σε κάθε widget στον HUD editor'
-      ],
+      newTitle: 'Τι άλλαξε στην {version}',
+      allVersions: 'Όλες οι εκδόσεις και τι άλλαξε η καθεμία',
       license: 'Δωρεάν για προσωπική χρήση. Μπορείς να το δώσεις σε φίλο, αλλά μην το ανεβάζεις αλλού και μην το πουλάς.',
       back: 'Πίσω στο client'
     },

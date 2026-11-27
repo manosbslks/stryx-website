@@ -6,6 +6,7 @@ import { LangProvider, useLang } from './i18n';
 import { ScrollTrigger } from './lib/gsap';
 import Home from './pages/Home';
 import DownloadPage from './pages/DownloadPage';
+import VersionsPage from './pages/VersionsPage';
 
 // Text lengths differ between Greek and English, so pinned sections are measured again.
 function RefreshOnLanguage() {
@@ -24,7 +25,7 @@ export default function App({ page }) {
       <RefreshOnLanguage />
       <a className="skip-link" href="#content">Skip to content</a>
       <Header page={page} />
-      <div id="content">{page === 'download' ? <DownloadPage /> : <Home />}</div>
+      <div id="content">{page === 'download' ? <DownloadPage /> : page === 'versions' ? <VersionsPage /> : <Home />}</div>
       <Footer />
     </LangProvider>
   );

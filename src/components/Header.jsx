@@ -30,6 +30,13 @@ export default function Header({ page }) {
           <a href={`${base}#free`}>{t('nav.free')}</a>
           <a href={`${base}#feedback`}>{t('nav.feedback')}</a>
           <a
+            className={page === 'versions' ? 'is-current' : undefined}
+            href="/versions/"
+            aria-current={page === 'versions' ? 'page' : undefined}
+          >
+            {t('nav.versions')}
+          </a>
+          <a
             className={`tab-download${page === 'download' ? ' is-current' : ''}`}
             href="/download/"
             aria-current={page === 'download' ? 'page' : undefined}
