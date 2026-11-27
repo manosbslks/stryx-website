@@ -232,11 +232,12 @@ export const strings = {
       needs: ['Windows 10 or 11, 64-bit', 'A Minecraft: Java Edition account', 'Internet for the first download'],
       newTitle: 'New in {version}',
       news: [
+        'Settings you change in the game are kept, also after a restart',
         'A new look for the whole launcher, with cards and animations on every page',
         'A faster first launch: music downloads after the game starts',
         'Minecraft menus, the title screen and the mods menu in the Astryx look, with a smooth font',
         'Working FPS lows, scoreboard prefixes, health on players and mobs, and a smooth minimap with players',
-        'A cog on every widget in the HUD editor, and faster game settings from the start'
+        'A cog on every widget in the HUD editor'
       ],
       license: 'Free for personal use. You can give a copy to a friend, but do not reupload or sell it.',
       back: 'Back to the client'
@@ -371,11 +372,12 @@ export const strings = {
       needs: ['Windows 10 ή 11, 64-bit', 'Λογαριασμό Minecraft: Java Edition', 'Internet για το πρώτο κατέβασμα'],
       newTitle: 'Νέα στην {version}',
       news: [
+        'Οι ρυθμίσεις που αλλάζεις μέσα στο παιχνίδι μένουν, και μετά από restart',
         'Νέα εμφάνιση σε όλο τον launcher, με κάρτες και animations σε κάθε σελίδα',
         'Πιο γρήγορη πρώτη εκκίνηση: η μουσική κατεβαίνει αφού ανοίξει το παιχνίδι',
         'Τα μενού του Minecraft, η αρχική οθόνη και το μενού των mods με το στυλ του Astryx και καθαρή γραμματοσειρά',
         'FPS lows που δουλεύουν, prefixes στο scoreboard, ζωή σε παίκτες και mobs, και ομαλό minimap με παίκτες',
-        'Γρανάζι σε κάθε widget στον HUD editor, και πιο γρήγορες ρυθμίσεις παιχνιδιού από την αρχή'
+        'Γρανάζι σε κάθε widget στον HUD editor'
       ],
       license: 'Δωρεάν για προσωπική χρήση. Μπορείς να το δώσεις σε φίλο, αλλά μην το ανεβάζεις αλλού και μην το πουλάς.',
       back: 'Πίσω στο client'
