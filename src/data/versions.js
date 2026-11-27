@@ -5,11 +5,9 @@ export const VERSIONS = [
   {
     version: '2.8.1',
     date: '2026-11-28',
-    title: { en: 'Launch notifications, and Settings fields fit again', el: 'Ειδοποιήσεις εκκίνησης, και τα πεδία στα Settings χωράνε ξανά' },
+    title: { en: 'Settings fields fit again', el: 'Τα πεδία στα Settings χωράνε ξανά' },
     items: [
-      { kind: 'new', en: 'When you start the game, Astryx sends your player name, the instance name and its mod file names to the Astryx Discord server. No screenshots, no IP address, no file contents. The first launch only shows a notice and sends nothing.', el: 'Όταν ξεκινάς το παιχνίδι, το Astryx στέλνει το όνομα παίκτη, το όνομα του instance και τα ονόματα των αρχείων των mods του στον Discord server του Astryx. Χωρίς screenshots, χωρίς IP, χωρίς περιεχόμενο αρχείων. Στην πρώτη εκκίνηση μόνο σε ενημερώνει και δεν στέλνει τίποτα.' },
-      { kind: 'new', en: 'Settings has a Privacy section: turn off "Share launch info with server" and nothing is sent. The license says the same, and asks you to accept it once more.', el: 'Τα Settings έχουν ενότητα Privacy: κλείσε το «Share launch info with server» και δεν στέλνεται τίποτα. Το ίδιο γράφει και η άδεια χρήσης, που σου ζητά να την αποδεχτείς άλλη μία φορά.' },
-      { kind: 'fix', en: 'The CurseForge key field in Settings is full width again, and the Discord button is back in About.', el: 'Το πεδίο του κλειδιού CurseForge στα Settings έχει ξανά όλο του το πλάτος, και το κουμπί Discord γύρισε στο About.' }
+      { kind: 'fix', en: 'The CurseForge key field in Settings is full width again, so you can type the key, and the Discord button is back in About.', el: 'Το πεδίο του κλειδιού CurseForge στα Settings έχει ξανά όλο του το πλάτος, ώστε να μπορείς να γράψεις το κλειδί, και το κουμπί Discord γύρισε στο About.' }
     ]
   },
   {
