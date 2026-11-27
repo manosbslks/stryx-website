@@ -3,13 +3,20 @@
 // kind: 'fix' (something that was broken works), 'new' (something you did not have), 'fast' (quicker).
 export const VERSIONS = [
   {
+    version: '2.7.2',
+    date: '2026-11-27',
+    title: { en: 'Fixes: the setup installs again, and Greek user names work', el: 'Fixes: το setup εγκαθιστά ξανά, και τα ελληνικά ονόματα χρήστη δουλεύουν' },
+    items: [
+      { kind: 'fix', en: 'The setup no longer says the file is damaged, and installs again. The 2.7.0 and 2.7.1 setups could not install; use this one.', el: 'Το setup δεν λέει πια ότι το αρχείο είναι χαλασμένο και εγκαθιστά κανονικά. Τα setup της 2.7.0 και της 2.7.1 δεν μπορούσαν να εγκαταστήσουν, οπότε χρησιμοποίησε αυτό.' },
+      { kind: 'fix', en: 'Astryx and the game start for Windows user names with Greek letters, on any language setting. When the usual folder cannot work, the setup suggests C:\\Astryx.', el: 'Το Astryx και το παιχνίδι ξεκινούν και σε ονόματα χρήστη με ελληνικά, με όποια ρύθμιση γλώσσας κι αν έχουν τα Windows. Όταν ο συνηθισμένος φάκελος δεν γίνεται, το setup προτείνει το C:\\Astryx.' }
+    ]
+  },
+  {
     version: '2.7.1',
     date: '2026-11-27',
-    title: { en: 'Fixes: the setup, your settings and Greek user names', el: 'Fixes: το setup, οι ρυθμίσεις σου και τα ελληνικά ονόματα χρήστη' },
+    title: { en: 'Your settings are kept', el: 'Οι ρυθμίσεις σου μένουν' },
     items: [
-      { kind: 'fix', en: 'The setup no longer says the file is damaged, and installs again.', el: 'Το setup δεν λέει πια ότι το αρχείο είναι χαλασμένο και εγκαθιστά κανονικά.' },
       { kind: 'fix', en: 'Features you switch on or off in the game stay that way after a restart. The launcher no longer puts back its own older choices.', el: 'Τα features που ανοίγεις ή κλείνεις μέσα στο παιχνίδι μένουν έτσι και μετά από restart. Ο launcher δεν ξαναβάζει τις δικές του παλιές επιλογές.' },
-      { kind: 'fix', en: 'Astryx and the game start for Windows user names with Greek letters, on any language setting. When the usual folder cannot work, the setup suggests C:\\Astryx.', el: 'Το Astryx και το παιχνίδι ξεκινούν και σε ονόματα χρήστη με ελληνικά, με όποια ρύθμιση γλώσσας κι αν έχουν τα Windows. Όταν ο συνηθισμένος φάκελος δεν γίνεται, το setup προτείνει το C:\\Astryx.' },
       { kind: 'fix', en: 'The Features page and Home show what you set in the game you played last.', el: 'Η σελίδα Features και το Home δείχνουν ό,τι έβαλες στο παιχνίδι που έπαιξες τελευταίο.' }
     ]
   },
